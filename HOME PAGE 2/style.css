@@ -1,0 +1,73 @@
+* { box-sizing: border-box; font-family: Arial; }
+
+body { margin: 0; background: #f4f6fb; }
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: #fff;
+}
+
+.navbar a { margin-left: 20px; text-decoration: none; color: #333; }
+
+.logo { color: #4f46e5; }
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px;
+}
+
+.hero h1 { font-size: 40px; }
+
+.features, .pricing {
+  text-align: center;
+  padding: 60px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background: #fff;
+  padding: 30px;
+  width: 220px;
+  border-radius: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 5px;
+  background: #ddd;
+  border: none;
+}
+
+.primary {
+  background: #4f46e5;
+  color: white;
+}
+
+.cta {
+  background: #4f46e5;
+  color: white;
+  text-align: center;
+  padding: 60px;
+}
+
+.auth {
+  width: 350px;
+  margin: 80px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.auth input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
